@@ -1,0 +1,17 @@
+git init
+git add .
+git commit -m "comment message"
+git branch -M main**************if branch is master*********
+git push -u origin main
+/**********/*
+
+after changing file
+git add .
+git commit -m "i have updated about file"
+git push
+
+******************/************how to host website on git hub***********
+open website on repositories
+at top center option  setting
+their is option pages
+then just change branch none to main

@@ -1,0 +1,3 @@
+1.it restrict direct access to method  and variable   how they are acess and modify
+2.it help to protect data improve security prevent accidental modification and mentalable.
+it is having modifier public,private,protected

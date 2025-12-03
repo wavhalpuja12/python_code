@@ -1,0 +1,233 @@
+Dictionary Questions
+
+1.Access the Value Associated with a Key
+2.Check if a Key Exists in a Dictionary
+3.Iterate Over a Dictionary and Print All Key-Value Pairs
+4.Merge Two Dictionaries
+5.Remove a Key from a Dictionary
+6.Find the Maximum and Minimum Values in a Dictionary
+7.Sort a Dictionary by Keys or Values
+8.Convert Two Lists (Keys and Values) into a Dictionary
+9.Get a List of All Keys and Values Separately
+10.Count the Frequency of Each Character in a String Using a Dictionary
+11.Update the Value of an Existing Key in a Dictionary
+12.Get the Default Value for a Non-Existent Key Without Raising an Error
+13.Reverse the Keys and Values in a Dictionary
+14.Create a Dictionary Using Dictionary Comprehension
+15.Remove All Entries from a Dictionary (Clear the Dictionary)\
+*******************************************************************************************************************************************************************************************
+Function:
+ 	In Python, a function is a reusable block of code designed to perform a specific task. It helps organize code, reduce repetition,  and improve readability.
+
+type of function:
+
+1. Built-in Functions
+These are provided by Python itself.
+print(len("hello"))   # len is a built-in function
+type(42)              # type is also built-in
+
+
+2. User-defined Functions
+Functions you create using def.
+def greet(name):
+    return f"Hello, {name}!"
+
+ 3. Recursive Functions
+Functions that call themselves.
+def factorial(n):
+    if n == 0:
+        return 1
+    return n * factorial(n - 1)
+
+
+4. Lambda (Anonymous) Functions
+Short, unnamed functions using lambda.
+square = lambda x: x * x
+print(square(5))  # Output: 25
+
+6. Generator Functions
+
+
+********global and local variable***********
+
+local variable:
+          variable that declare inside function and accessible only that function is called local variable
+global variable:
+ 	variable that declare outside function and accessible inside and outside that function is called local variable
+
+global keyword:
+ 	inside function we can declare global variable using global keyword.
+
+parameter= at the time of function defining and argument= at the time of function calling
+
+#********types of argument*********
+1.positional Argument(required to pass value in order)
+2.default Argument(if value is not provided then default is use)
+3.keyword Argument=(order of values does not matter as we need to use keyword)
+4.variable length argument(*args(argument),**args(keyword argument)(when we dont know how many values come .then we use this argument))
+
+argument=it use to pass any number of positional argument without name . it just like tuple.
+keyword argument = Its lets your function access multiple keyword argument. it collect into dictionary
+
+Argument Sequence matter
+- a: regular argument
+- *args: extra positional
+- b=0: keyword-only with default
+- **kwargs: extra keyword arguments
+
+Its allows you to easily include variable or expression inside directly within string
+It automatically evaluate
+
+********************************************************************************************************************************
+Excercise 1 using functions.
+# 1.Print 1 - 10 Numbers using for/while Loop
+# 2.Print table of 5
+# 3.Print rectangle pattern using for loop (*)
+# 4.Print Even Numbers between 1-50
+5.Prime Number
+6.Reverse Number
+7.Palindrome Number
+8.Armstrong Number
+9.Prime Number Series
+10.Fibo series
+
+
+***********oops*********
+object  oriented programming
+importance of class and object
+1.free flow
+2.security
+
+
+******************************************************************************************************************************************************************************************
+1. Inheritance
+
+Inheritance is an OOP concept where one class (child/subclass) acquires the properties and behaviors of another class (parent/superclass).
+
+Key Points
+
+Promotes code reusability.
+
+Allows creation of hierarchical relationships.
+
+Child class can use or extend parent methods.
+
+Types:
+
+Single Inheritance – one parent → one child
+
+Multilevel Inheritance – parent → child → grandchild
+
+Hierarchical Inheritance – one parent → multiple children
+
+Multiple Inheritance (in languages like Python) – child → multiple parents
+
+Hybrid Inheritance – combination of multiple types
+****************************************************************************************************************************************************************************************
+2. Polymorphism
+
+Polymorphism means one name, many forms.
+It allows the same function or operator to have different behaviors depending on the context.
+
+Types
+
+Compile-time Polymorphism
+
+Method overloading
+
+Operator overloading
+
+Run-time Polymorphism
+
+
+3. Encapsulation
+
+Encapsulation is the process of bundling data and methods that operate on that data within a single unit (class) and restricting direct access.
+
+Key Points
+
+Protects data from unauthorized access.
+
+Achieved using private and protected attributes.
+
+Uses getters and setters for controlled access.
+
+
+
+*************************************************************************************************************************************************************************************
+Abstraction:
+minimum one  abstract method required for calling  abstraction and we can add multiple abstraction method
+
+
+**************************************************************************************************************************************************************************************
+Exception handling:
+Exception handling is a mechanism that allows you to handle runtime errors so that the program does not crash and can continue running smoothly.
+
+Definition (Perfect for exam)
+
+Exception handling is a mechanism that allows you to handle runtime errors so that the program does not crash and can continue running smoothly.
+
+Exceptions occur when something unexpected happens during program execution — like dividing by zero, file not found, wrong input, etc.
+
+Python provides try, except, else, finally blocks to handle these errors.
+
+🧩 Why do we use Exception Handling?
+
+✔ To prevent program crashes
+✔ To handle unexpected inputs
+✔ To show user-friendly messages
+✔ To continue program execution safely
+
+
+Finally:
+It is use when we want to run some code no matter whats happens like if errors occurs or not finally block  gets executed
+
+It mainly use for cleanup task when we are occurring with filles then file must gets close.
+when occurring with database collection  get close
+
+
+*****************custom Exception*************
+create your own class with name of exception and inherit the predefine predefine exception class
+by using the rage keyword we can rage the exception.
+
+******************************************************************************************************************************************************************************************
+File handling:
+It allow to your python program create ,delete, update, read file.
+python is having bult in function open() ,close(), read(), append() etc.
+file handling :- .txt, .csv, .pdf etc
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
